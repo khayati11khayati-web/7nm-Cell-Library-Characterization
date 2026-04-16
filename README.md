@@ -27,3 +27,5 @@ To run the HSPICE transient simulation for the Inverter:
 1. Ensure you have the ASAP7 7nm TT models referenced in the netlist.
 2. Run the simulation: `hspice Inverter_testbench.sp > inv_sim.lis`
 3. View the results using Synopsys WaveView.
+
+unable to upload all of the thing , if you need help , just contact me through GitHub: https://github.com/khayati11khayati-web
