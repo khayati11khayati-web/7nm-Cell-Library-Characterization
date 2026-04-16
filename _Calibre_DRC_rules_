@@ -1,0 +1,24 @@
+//
+//  Rule file generated on Sat Mar 28 14:43:14 2026
+//  by Calibre Interactive v2024.4_12.9    Tue Oct 1 20:34:14 PDT 2024
+//
+//      *** PLEASE DO NOT MODIFY THIS FILE ***
+//
+//
+
+LAYOUT PATH "Combined.calibre.db"
+LAYOUT SYSTEM GDSII
+LAYOUT PRIMARY "Combined"
+
+DRC RESULTS DATABASE "Combined.drc.results" ASCII
+DRC CELL NAME YES CELL SPACE XFORM
+
+DRC SUMMARY REPORT "Combined.drc.summary" REPLACE HIER
+
+DRC MAXIMUM RESULTS 1000
+
+DRC MAXIMUM VERTEX 4096
+
+DRC ICSTATION YES
+
+INCLUDE "/home/012/a/aj/dal094040/asap7/Calibre_DRC_rules"
